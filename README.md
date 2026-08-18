@@ -1,4 +1,4 @@
-# Portfolio — React (Assignment 2)
+# Personal Portfolio
 
 An interactive, multi-page React conversion of the static HTML/CSS portfolio from
 Assignment 1, using `react-router-dom` for client-side routing.
