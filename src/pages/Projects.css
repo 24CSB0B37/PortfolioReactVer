@@ -1,0 +1,2 @@
+/* Grid layout for the card list lives in components/ProjectCard.css
+   since .projectlayout is only ever used to arrange ProjectCards. */

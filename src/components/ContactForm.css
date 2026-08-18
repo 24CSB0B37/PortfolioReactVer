@@ -1,0 +1,57 @@
+.formcontact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.fieldfull {
+  grid-column: 1 / -1;
+}
+label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+input,
+textarea {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 4px;
+  padding: 0.7rem 0.85rem;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  transition: border-color var(--transition);
+}
+input:focus,
+textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+.fielderror {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #e5484d;
+}
+.formcontact .btn {
+  grid-column: 1 / -1;
+  width: fit-content;
+}
+.formsuccess {
+  grid-column: 1 / -1;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .formcontact {
+    grid-template-columns: 1fr;
+  }
+}

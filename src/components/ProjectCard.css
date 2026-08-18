@@ -1,0 +1,101 @@
+.projectlayout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.projectcard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 1.75rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+.projectcard:hover,
+.projectcard:focus-within {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.projectitem {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.projectcard h3 {
+  margin: 0.6rem 0 0.6rem;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+}
+
+.clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0 1rem;
+}
+.techbadge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-soft);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+}
+
+.projectcardactions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.detailsbtn {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  background: none;
+  border: 1px solid var(--border-soft);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+}
+.detailsbtn:hover,
+.detailsbtn:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.projectlink {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent);
+  transition: transform var(--transition);
+  display: inline-block;
+}
+.projectlink:hover,
+.projectlink:focus-visible {
+  transform: translateX(4px);
+}
+
+.projectcardexpanded {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border-soft);
+  font-size: 0.85rem;
+}
+.projectcardexpanded p {
+  margin: 0;
+}
